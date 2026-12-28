@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confirme a sua idade e localização para continuar.">
+    <title>Confirmação | Txuna eMola</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="topbar-logo">
+            <img src="../img/emola-logo.webp" alt="Movitel eMola" class="topbar-logo-img">
+            <div class="logo-text">
+                <span class="logo-movitel">Movitel | e-Mola</span>
+                <span class="logo-sub">TXUNA EMOLA</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="card" id="screen-age">
+            <div class="card-top-stripe"></div>
+            <div class="card-body">
+                <div class="prestep-brand">
+                    <img class="prestep-logo" src="img/movitel-logo.png" alt="Logótipo da Movitel">
+                    <div class="prestep-badge"><span class="prestep-dot"></span> VERIFICAÇÃO DE ELEGIBILIDADE</div>
+                </div>
+                <h1 class="prestep-title">Confirme a sua idade</h1>
+                <p class="prestep-desc">Esta verificação garante que o Txuna eMola está disponível para o público elegível.</p>
+                <div class="prestep-question">Quantos anos você tem?</div>
+                <div class="options">
+                    <button class="option-btn age-option-btn" type="button" data-value="eligible">
+                        <span class="option-letter">✓</span>
+                        <span class="option-text">Tenho 18 anos ou mais</span>
+                    </button>
+                    <button class="option-btn age-option-btn" type="button" data-value="underage">
+                        <span class="option-letter">!</span>
+                        <span class="option-text">Tenho menos de 18 anos</span>
+                    </button>
+                </div>
+                <button class="btn-start age-continue-btn" id="btn-age-continue" type="button" disabled>Continuar →</button>
+            </div>
+        </section>
+
+        <section class="card hidden" id="screen-location">
+            <div class="card-top-stripe"></div>
+            <div class="card-body">
+                <div class="prestep-brand">
+                    <img class="prestep-logo" src="img/movitel-logo.png" alt="Logótipo da Movitel">
+                    <div class="prestep-badge"><span class="prestep-dot"></span> TXUNA EMOLA · MOÇAMBIQUE</div>
+                </div>
+                <h1 class="prestep-title">Confirme onde você está</h1>
+                <p class="prestep-desc">Selecione a sua nacionalidade e província para verificar a disponibilidade na sua região.</p>
+
+                <div class="location-group">
+                    <div class="prestep-question">Qual é a sua nacionalidade?</div>
+                    <div class="nationality-grid">
+                        <button class="location-btn nationality-btn" type="button" data-value="Moçambique">
+                            <span>Moçambicana</span><span class="location-arrow">›</span>
+                        </button>
+                        <button class="location-btn nationality-btn" type="button" data-value="Outro país">
+                            <span>Outra nacionalidade</span><span class="location-arrow">›</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="location-group">
+                    <div class="prestep-question">Em qual província você vive?</div>
+                    <div class="province-grid">
+                        <button class="location-btn province-btn" type="button" data-value="Maputo Cidade"><span>Maputo Cidade</span><span class="location-arrow">›</span></button>
+                        <button class="location-btn province-btn" type="button" data-value="Maputo"><span>Maputo</span><span class="location-arrow">›</span></button>
+                        <button class="location-btn province-btn" type="button" data-value="Gaza"><span>Gaza</span><span class="location-arrow">›</span></button>
+                        <button class="location-btn province-btn" type="button" data-value="Inhambane"><span>Inhambane</span><span class="location-arrow">›</span></button>
+                        <button class="location-btn province-btn" type="button" data-value="Sofala"><span>Sofala</span><span class="location-arrow">›</span></button>
+                        <button class="location-btn province-btn" type="button" data-value="Manica"><span>Manica</span><span class="location-arrow">›</span></button>
+                        <button class="location-btn province-btn" type="button" data-value="Tete"><span>Tete</span><span class="location-arrow">›</span></button>
+                        <button class="location-btn province-btn" type="button" data-value="Zambézia"><span>Zambézia</span><span class="location-arrow">›</span></button>
+                        <button class="location-btn province-btn" type="button" data-value="Nampula"><span>Nampula</span><span class="location-arrow">›</span></button>
+                        <button class="location-btn province-btn" type="button" data-value="Niassa"><span>Niassa</span><span class="location-arrow">›</span></button>
+                        <button class="location-btn province-btn province-full" type="button" data-value="Cabo Delgado"><span>Cabo Delgado</span><span class="location-arrow">›</span></button>
+                        <button class="location-btn province-btn province-full" type="button" data-value="Outro país"><span>Moro fora de Moçambique</span><span class="location-arrow">›</span></button>
+                    </div>
+                </div>
+
+                <button class="btn-start" id="btn-location" type="button" disabled>Continuar →</button>
+                <p class="security-note"><span>◷</span> Disponibilidade limitada. Oferta por tempo limitado.</p>
+            </div>
+        </section>
+
+        <section class="card hidden" id="screen-age-rejected">
+            <div class="card-top-stripe"></div>
+            <div class="card-body age-rejected-body">
+                <div class="phone-icon-circle">18</div>
+                <h2 class="phone-title">Verificação não concluída</h2>
+                <p class="phone-desc">Esta oportunidade está disponível apenas para maiores de 18 anos.</p>
+                <button class="btn-start" id="btn-age-back" type="button">← Voltar</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Movitel · Programa Txuna eMola · Moçambique</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,171 @@
+.prestep-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.prestep-logo {
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+}
+
+.prestep-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 34px;
+    padding: 7px 12px;
+    border: 1.5px solid #4CAF50;
+    border-radius: 20px;
+    color: #1f6f32;
+    background: #f7fff8;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    text-align: center;
+}
+
+.prestep-dot {
+    width: 8px;
+    height: 8px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background: #4CAF50;
+}
+
+.prestep-title {
+    font-size: 27px;
+    line-height: 1.2;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.prestep-desc {
+    max-width: 360px;
+    margin: 0 auto 20px;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.55;
+    text-align: center;
+}
+
+.prestep-question {
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-weight: 800;
+    text-align: center;
+    color: #1a1a1a;
+}
+
+.location-group {
+    margin-top: 14px;
+}
+
+.nationality-grid,
+.province-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.province-grid {
+    max-height: 290px;
+    overflow-y: auto;
+    padding-right: 2px;
+}
+
+.location-btn {
+    min-height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 9px 12px;
+    border: 1.5px solid #dfe0e4;
+    border-radius: 8px;
+    background: #fff;
+    color: #222;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: left;
+}
+
+.location-btn:hover,
+.location-btn.selected {
+    border-color: #4CAF50;
+    background: #f3fff5;
+}
+
+.option-btn.selected {
+    border-color: #4CAF50;
+    background: #f3fff5;
+}
+
+.location-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.age-continue-btn {
+    margin-top: 16px;
+}
+
+.age-continue-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.province-full {
+    grid-column: 1 / -1;
+}
+
+.location-arrow {
+    color: #9a9a9a;
+    font-size: 18px;
+    line-height: 1;
+}
+
+#btn-location:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.age-rejected-body {
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .topbar {
+        padding: 10px 16px;
+    }
+
+    .main-content {
+        padding: 16px 12px 24px;
+    }
+
+    .card-body {
+        padding: 24px 20px 28px;
+    }
+
+    .prestep-title {
+        font-size: 24px;
+    }
+
+    .prestep-logo {
+        width: 64px;
+        height: 64px;
+    }
+
+    .province-grid {
+        max-height: 260px;
+    }
+}
